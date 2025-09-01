@@ -1,0 +1,249 @@
+/* resetear estilos de navegador */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/**variables personalizadas para nuestra paleta de colores**/
+:root{
+    --color-principal-fondo: #cdb4db;
+    --color-titulos: #a2d2ff;
+    --color-texto: #3a3335;
+    --color-botones: #bde0fe;
+
+}
+.eagle-lake-regular {
+  font-family: "Eagle Lake", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tangerine-bold {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: violat;
+}
+
+body{
+    font-family: "Tangerine", cursive;
+    background-color: var(--color-principal-fondo);
+    color: var(--color-texto);
+    justify-content: center;
+    /**text-align: center;*/
+    display: flex;
+    justify-content: center;
+}
+/**.container
+    max-width: 800px ;/* ancho maximo en pantalla 
+    width: 100%; /** ocupa todo el ancho disponible
+    border: 10px solid cornflowerblue;
+}*/
+
+.page-header {
+    text-align: center;
+    margin-bottom: 20px; /** crea espacio debajo de heater*/
+   
+}
+
+h1{
+    font-family: "Tangerine", cursive;
+    color : rgb(242, 11, 242);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Important debe usarse con moderación, evitar su uso lo más psoble.
+h1{
+    color: pink !important;
+}*/
+/**selecciona la clase page-header */
+.page-header p{
+     margin-top: 30px;
+}
+#subtitle {
+    font-family:"Eagle Lake", serif;
+    color: var(--color-texto);
+}
+
+/**tarjeta*/
+.card {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px; /** bordes redondeados */
+    padding: 10px; /** espacio interno */
+    margin: 25px; /** espacio externo */
+     
+    /**fexbox*/
+    display: flex; /** convierte en contenedor flexible */
+    align-items: center; /** alinea los elemtos dentro de la tarjeta */
+    gap: 50px; /** espacio entre los elementos dentro de la tarjeta */
+    }
+
+    /**pseudo clase hover */
+.card:hover{
+    transform: translatey(-5px); /** mueve la tarjeta 5px hacia arriba */
+    box-shadow: 10px 5px 5px var(--color-botones); /** sombra */
+}
+
+h2{
+    font-size: 4em; /** unidad em es relativa al tamaño de la fuente del elemento padre */
+}
+
+img{
+    width: 150px;
+    height:75px;
+}
+
+button{
+    background-color: var(--color-botones);
+    border: 1px solid black;
+    padding: 12px;
+   
+}
+
+.card {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px; /** bordes redondeados */
+    padding: 10px; /** espacio interno */
+    margin: 25px; /** espacio externo */
+     
+    /**fexbox*/
+    display: flex; /** convierte en contenedor flexible */
+    align-items: center; /** alinea los elemtos dentro de la tarjeta */
+    gap: 50px; /** espacio entre los elementos dentro de la tarjeta */
+    }
+
+    /**pseudo clase hover */
+.card:hover{
+    transform: translatey(-5px); /** mueve la tarjeta 5px hacia arriba */
+    box-shadow: 10px 5px 5px var(--color-botones); /** sombra */
+}
+
+
+
+
+h3{
+    font-size: 4em;
+}
+
+body{
+    font-family: "Tangerine", cursive;
+    background-color: var(--color-principal-fondo);
+    color: var(--color-texto);
+    justify-content: center;
+   
+}
+
+img{
+    width: 150px;
+    height:75px;
+}
+
+button{
+    background-color: var(--color-botones);
+    border: 1px solid black;
+    padding: 12px;
+   
+}
+
+.card {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 25px;
+     
+    display: flex;
+    align-items: center;
+    
+
+    gap: 50px;
+    }
+
+.card:hover{
+    transform: translatey(-5px);
+    box-shadow: 10px 5px 5px var(--color-botones);
+}
+
+
+
+
+
+
+h4{
+    font-size: 4em;
+}
+
+img{
+    width: 150px;
+    height:75px;
+}
+
+button{
+    background-color: var(--color-botones);
+    border: 1px solid black;
+    padding: 12px;
+   
+}
+
+.card {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px; 
+    padding: 10px;
+    margin: 25px;
+     
+    /**fexbox*/
+    display: flex; 
+    align-items: center;
+    gap: 50px;
+    }
+
+    /**pseudo clase hover */
+.card:hover{
+    transform: translatey(-5px); /** mueve la tarjeta 5px hacia arriba */
+    box-shadow: 10px 5px 5px var(--color-botones); /** sombra */
+}
+
+
+
+
+
+
+
+h5{
+    font-size: 4em; /** unidad em es relativa al tamaño de la fuente del elemento padre */
+}
+
+img{
+    width: 150px;
+    height:75px;
+}
+
+button{
+    background-color: var(--color-botones);
+    border: 1px solid black;
+    padding: 12px;
+   
+}
+
+.card {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px; /** bordes redondeados */
+    padding: 10px; /** espacio interno */
+    margin: 25px; /** espacio externo */
+     
+    /**fexbox*/
+    display: flex; /** convierte en contenedor flexible */
+    align-items: center; /** alinea los elemtos dentro de la tarjeta */
+    gap: 50px; /** espacio entre los elementos dentro de la tarjeta */
+    }
+
+    /**pseudo clase hover */
+.card:hover{
+    transform: translatey(-5px); /** mueve la tarjeta 5px hacia arriba */
+    box-shadow: 10px 5px 5px var(--color-botones); /** sombra */
+}
